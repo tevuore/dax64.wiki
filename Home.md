@@ -1,3 +1,3 @@
-Welcome to the dax64 wiki!
+[ff](ff)Welcome to the dax64 wiki!
 
-[[Supage]
+[Subage](Subzss
